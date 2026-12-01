@@ -5,6 +5,7 @@ Markus Karmann, Shile Li, Qi Zhang, Peng-Tao Jiang, Bo Li, Puneet K. Dokania, Ph
 <p align="center">
   <a href="https://mkarmann.github.io/synth-hair-project-page/index.html"><img src="https://img.shields.io/badge/Project-Page-2ea44f" alt="Project Page"></a>
   <a href="https://arxiv.org/abs/2611.35303"><img src="https://img.shields.io/badge/arXiv-2611.35303-b31b1b.svg" alt="arXiv"></a>
+  <img src="https://img.shields.io/badge/NeurIPS%202026-Poster-blue" alt="NeurIPS 2026 Poster">
 </p>
 
 ![](images/thumbnail.png)
